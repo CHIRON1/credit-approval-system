@@ -1,5 +1,5 @@
 
-# CreditNest
+# Credit-approval-system-CREDNEST
 
 CreditNest is a credit approval system designed to streamline the process of loan approvals by utilizing past transactional data and predicting future transactions. Our system leverages a robust tech stack including Django, Celery, Redis, and Docker to ensure efficient and reliable service.
 
